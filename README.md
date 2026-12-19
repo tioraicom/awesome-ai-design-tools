@@ -50,6 +50,7 @@ The canvas an interface is drawn on, and what it produces for the next person.
 
 - **[Creatie](https://creatie.ai/)** — Generation built into the canvas, aimed at teams migrating from a file-based tool. `Freemium` `Web` `Windows` `macOS`
 - **[Figma](https://www.figma.com/)** — Where the design system lives, and the format a contractor expects to receive. `Freemium` `Web` `Windows` `macOS`
+- **[Kite (kite.new)](https://kite.new/)** — People and AI agents share one canvas; agents draw editable layers through a hosted MCP server, in the same file the team edits. `Freemium` `Web` `Windows` `macOS`
 - **[Lunacy](https://icons8.com/lunacy)** — Runs offline and opens Sketch files, which is a narrow need nothing else covers. `Freemium` `Windows` `macOS` `Linux`
 - **[Motiff](https://www.motiff.com/)** — Detects where a screen departs from the design system rather than only rendering it. `Freemium` `Web` `Windows` `macOS`
 - **[Penpot](https://penpot.app/)** — Self-hostable and open format, so the files do not depend on a company continuing to exist. `Open Source` `Web` `Linux`
